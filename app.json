@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "expo-router-example",
+    "slug": "expo-router-example",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true, 
+      "bundleIdentifier": "com.tuempresa.tuapp",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Necesitamos acceder a tu ubicación para mostrar tu posición en el mapa"
+      }, 
+      "config": {
+        "key": "AIzaSyByp-eE58ob7Ad0gs-PkQUeENnXxmuFdFc"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }, 
+      "permissions": ["ACCESS_FINE_LOCATION"], 
+      "config": {
+        "googleMaps": {
+          "key": "AIzaSyByp-eE58ob7Ad0gs-PkQUeENnXxmuFdFc"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "newArchEnabled": true
+          },
+          "android": {
+            "newArchEnabled": true
+          }
+        }
+      ],
+      "expo-web-browser" 
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
